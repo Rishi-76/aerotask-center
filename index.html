@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroTask // Performance Command Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="dashboard-header">
+            <div class="brand-group">
+                <h1>AEROTASK // PROCESS MANAGEMENT CORE</h1>
+                <p>Real-time system resource allocation, scheduling grids, and kernel metric modeling.</p>
+            </div>
+            <div class="telemetry-pill">REFRESH RATE: <span id="refresh-speed">1200ms</span></div>
+        </header>
+
+        <div class="dashboard-grid">
+            
+            <section class="card analytics-card">
+                <h2>[01] HARDWARE COMPONENT FREQUENCY METRICS</h2>
+                <p class="panel-desc">Dynamic hardware utilization values updating via asynchronous background clock cycles.</p>
+                
+                <div class="metric-row">
+                    <div class="metric-info">
+                        <span>CPU Core Load (Simulated)</span>
+                        <strong id="cpu-text-pct">0%</strong>
+                    </div>
+                    <div class="bar-track"><div id="cpu-bar-fill" class="bar-fill blue"></div></div>
+                </div>
+
+                <div class="metric-row">
+                    <div class="metric-info">
+                        <span>System Memory RAM Allocation</span>
+                        <strong id="ram-text-pct">0%</strong>
+                    </div>
+                    <div class="bar-track"><div id="ram-bar-fill" class="bar-fill cyan"></div></div>
+                </div>
+
+                <div class="metric-row">
+                    <div class="metric-info">
+                        <span>GPU Thread Pipeline Load</span>
+                        <strong id="gpu-text-pct">0%</strong>
+                    </div>
+                    <div class="bar-track"><div id="gpu-bar-fill" class="bar-fill purple"></div></div>
+                </div>
+            </section>
+
+            <section class="card process-card">
+                <h2>[02] ACTIVE KERNEL PROCESS MANAGER</h2>
+                <p class="panel-desc">Click any processing line node to run a thread signal interrupt and terminate the task instantly.</p>
+                
+                <div class="table-frame">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>PID</th>
+                                <th>Process Name</th>
+                                <th>Status</th>
+                                <th>Memory Footprint</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="process-table-body">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="card system-control-card broad">
+                <h2>[03] DIAGNOSTIC MANIFEST ARCHIVE LOGS</h2>
+                <p class="panel-desc">Compile current allocation frames and thread state pools into a local system diagnostics text report.</p>
+                <div class="action-btn-row">
+                    <button id="spawn-task-btn" class="secondary-btn">SPAWN NEW SIMULATED TASK</button>
+                    <button id="download-diag-btn" class="primary-btn">DOWNLOAD DIAGNOSTIC SNAPSHOT (.TXT)</button>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
